@@ -1,0 +1,17 @@
+name,type,intensity,muscle_group,equipment,goal
+Push Ups,strength,medium,chest,none,muscle
+Bench Press,strength,high,chest,barbell,muscle
+Squats,strength,high,legs,barbell,muscle
+Lunges,strength,medium,legs,dumbbell,muscle
+Plank,flexibility,low,core,mat,flexibility
+Jumping Jacks,cardio,medium,full_body,none,endurance
+Burpees,cardio,high,full_body,none,fat_loss
+Yoga Stretch,flexibility,low,full_body,mat,flexibility
+Deadlift,strength,high,back,barbell,muscle
+Bicep Curls,strength,medium,arms,dumbbell,muscle
+Mountain Climbers,cardio,high,core,none,fat_loss
+Cycling,cardio,medium,legs,machine,endurance
+Lat Pulldown,strength,medium,back,machine,muscle
+Leg Press,strength,high,legs,machine,muscle
+Sit Ups,strength,medium,abs,mat,fat_loss
+Running,cardio,high,legs,none,endurance
